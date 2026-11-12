@@ -25,7 +25,7 @@ Founder of **[Datano](https://datano.com.br)** — a consultancy focused on data
 
 My work combines **data governance & quality**, **AI/LLM agents & MCP tooling**, **data engineering & ML pipelines**, **cloud/DevOps & VPS orchestration**, **Microsoft 365 / SharePoint / Graph API integrations**, and **network automation (MikroTik, RouterOS, proxies)**.
 
-Creator of **[pyaccelerate](https://github.com/GuilhermeP96/pyaccelerate)** — a Python acceleration engine with multi-GPU, NPU, IoT, and Kubernetes support — and **Animus**, a self-hosted AI memory synchronization network.
+Creator of **[pyaccelerate](https://github.com/GuilhermeP96/pyaccelerate)** — a Python acceleration engine with multi-GPU, NPU, IoT, and Kubernetes support — and **[Animus](https://github.com/GuilhermeP96/animus)**, an open-source, self-hosted AI memory and context network.
 
 Currently working on GPU-aware optimization for [ollama](https://github.com/ollama/ollama) and contributing to the AI inference ecosystem.
 
@@ -90,6 +90,7 @@ Across my previous roles at Claro, I reduced data processing time by **97.22%** 
 
 | Project | Description | Tech |
 |---------|-------------|------|
+| [Animus](https://github.com/GuilhermeP96/animus) | Open-source, self-hosted memory and context synchronization network for AI assistants | Python, FastAPI, SQLite FTS5, MCP, Obsidian |
 | [pyaccelerate](https://github.com/GuilhermeP96/pyaccelerate) | High-performance Python acceleration engine -- CPU, multi-GPU, NPU, IoT, K8s, auto-tuning | Python, CUDA, Cython, Rust |
 | [ollama-accelerate](https://github.com/GuilhermeP96/ollama-accelerate) | Automatic hardware detection and performance optimization for Ollama | Python |
 | [python-gpu-statistical-analysis](https://github.com/GuilhermeP96/python-gpu-statistical-analysis) | GPU-accelerated statistical analysis with CuPy/CUDA and NumPy fallback | Python, CUDA |
@@ -155,20 +156,28 @@ Areas include data engineering, web apps, network automation, enterprise integra
 
 ### AI & ML Projects
 
-#### Animus — AI Memory Synchronization Network
+#### [Animus](https://github.com/GuilhermeP96/animus) — Open-Source AI Memory & Context Network
 
-**Animus** is a private, self-hosted memory synchronization network for AI assistants. It collects, indexes, curates, and syncs context across machines through a secured hub:
+<a href="https://github.com/GuilhermeP96/animus">
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=GuilhermeP96&repo=animus&theme=tokyonight" alt="Animus repository" />
+</a>
 
-- **Multi-assistant collection**: GitHub Copilot Chat and CLI, Claude Code, Antigravity, project instructions, prompts, agent definitions, and curated notes.
-- **Knowledge retrieval**: SQLite FTS5 search across sessions, projects, decisions, and reusable technical context.
-- **Knowledge OS**: Verified material is promoted into a structured Obsidian vault, keeping raw memory separate from curated knowledge.
-- **Secure synchronization**: Signed HTTPS requests, replay protection, peer identity and version visibility through a self-hosted hub.
-- **Peer lifecycle**: Automatic release checks plus idempotent ZIP packages for installation, update, or repair on Linux and Windows.
-- **MCP and Web**: MCP retrieval for compatible assistants and a sanitized Markdown viewer with Mermaid diagram rendering.
+[![Latest release](https://img.shields.io/github/v/release/GuilhermeP96/animus?display_name=tag&sort=semver)](https://github.com/GuilhermeP96/animus/releases/latest)
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-663399.svg)](https://github.com/GuilhermeP96/animus/blob/master/LICENSE)
+[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://github.com/GuilhermeP96/animus/blob/master/pyproject.toml)
+[![MCP](https://img.shields.io/badge/Protocol-MCP-111827)](https://github.com/GuilhermeP96/animus#MCP--consumir-as-mem%C3%B3rias-no-copilot--claude-code)
 
-The MCP interface makes the network practical day-to-day: assistants can retrieve relevant notes, prior decisions, project conventions, and previous sessions on demand without exposing infrastructure details publicly.
+**Animus** gives AI assistants durable, shared context across machines while keeping the memory infrastructure under the user's control. It is now [open source under GNU AGPLv3](https://github.com/GuilhermeP96/animus) and can run as a local peer, a self-hosted hub, or both.
 
-Tech: Python, FastAPI, Pydantic, SQLite FTS5, HTTPS, HMAC-SHA256, Obsidian, Mermaid, Docker, systemd, Windows Task Scheduler, MCP.
+- **Multi-assistant memory** — collects and normalizes context from GitHub Copilot Chat and CLI, Claude Code, Google Antigravity, project instructions, prompts, agent definitions, and persistent notes.
+- **MCP-native retrieval** — compatible assistants can search sessions, recall decisions, navigate related context, and work with the same synchronized knowledge on demand.
+- **Human-governed knowledge** — an opt-in Obsidian layer separates raw memory, curated candidates, and verified knowledge, with provenance and safe export boundaries.
+- **Private-by-design deployment** — local SQLite FTS5 indexes, a self-hosted FastAPI hub, signed HTTPS synchronization, replay protection, and per-peer identity keep operators in control.
+- **Cross-platform lifecycle** — Windows Desktop plus daemonized Windows, Linux, and macOS peers support installation, health visibility, synchronization, and verified self-updates.
+
+**Stack:** Python, FastAPI, Pydantic, SQLite FTS5, MCP, Obsidian, Docker, HTTPS, HMAC-SHA256, systemd, and Windows Task Scheduler.
+
+[Source code](https://github.com/GuilhermeP96/animus) · [Latest release](https://github.com/GuilhermeP96/animus/releases/latest) · [Documentation](https://github.com/GuilhermeP96/animus#readme) · [Project page](https://datano.com.br/animus)
 
 #### Multi-Agent Orchestration Platform
 

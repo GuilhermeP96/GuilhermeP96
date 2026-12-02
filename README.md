@@ -109,22 +109,23 @@ Across my previous roles at Claro, I reduced data processing time by **97.22%** 
 ### Private Activity
 
 <!-- START_SECTION:private_activity -->
-Beyond public repos, I maintain **67** private projects spanning:
+Beyond public repos, I maintain **80** private projects spanning:
 
 | Language | Projects |
 |----------|----------|
-| Python | 25 |
-| TypeScript | 7 |
-| PowerShell | 7 |
+| Python | 33 |
+| TypeScript | 8 |
+| PowerShell | 8 |
+| Other / not classified | 5 |
 | Shell | 4 |
-| Other | 4 |
 | HTML | 4 |
-| JavaScript | 3 |
+| JavaScript | 4 |
 | RouterOS Script | 3 |
 | Java | 2 |
 | C# | 2 |
 | PHP | 1 |
 | TSQL | 1 |
+| C | 1 |
 | Go | 1 |
 | VBA | 1 |
 | Jupyter Notebook | 1 |
@@ -144,9 +145,10 @@ Areas include data engineering, web apps, network automation, enterprise integra
 <!-- START_SECTION:pyaccelerate -->
 | Metric | Value |
 |--------|-------|
-| Version | v0.11.2 |
+| PyPI Version | [0.12.0](https://pypi.org/project/pyaccelerate/0.12.0/) |
+| Latest GitHub Release | [v0.11.2](https://github.com/GuilhermeP96/pyaccelerate/releases/tag/v0.11.2) |
 | Modules | 27 |
-| Test Files | 20 |
+| Test Files | 21 |
 | Stars | 0 |
 | GPU Vendors | NVIDIA, AMD, Intel, ARM |
 | Platforms | Linux, Windows, macOS, Android/Termux, IoT/SBC |
@@ -243,7 +245,7 @@ Client identities, domains, hostnames, repositories, environment topology, crede
 | [Aios](https://github.com/GuilhermeP96/Aios) | [harshitgavita-07/Aios](https://github.com/harshitgavita-07/Aios) | `feat/sdk-streaming-hardware-aware` | PR Merged |
 | [kedro](https://github.com/GuilhermeP96/kedro) | [kedro-org/kedro](https://github.com/kedro-org/kedro) | `2973-enable-access-to-omegaconfigloader-dictconfig-instead-of-dict-only`, `base-0.19.15`, `chore/reflection_system` | -- |
 | [kedro-mlflow](https://github.com/GuilhermeP96/kedro-mlflow) | [Galileo-Galilei/kedro-mlflow](https://github.com/Galileo-Galilei/kedro-mlflow) | `645-on_pipeline_error-raises-an-error-when-the-pipeline-fails-and-threadrunner-is-used`, `dependabot/pip/mlflow-gte-2.7.0-and-lt-4.0.0`, `dependabot/pip/pytest-cov-gte-2.8.0-and-lt-8.0.0` | PR Open |
-| [kedro-viz](https://github.com/GuilhermeP96/kedro-viz) | [kedro-org/kedro-viz](https://github.com/kedro-org/kedro-viz) | `2660-metadata-backup`, `bug/icon-color`, `chore/backend_v2_strat` | PR Open |
+| [kedro-viz](https://github.com/GuilhermeP96/kedro-viz) | [kedro-org/kedro-viz](https://github.com/kedro-org/kedro-viz) | `2660-metadata-backup`, `bug/icon-color`, `chore/backend_v2_strat` | PR Closed |
 | [mcp-server-excel](https://github.com/GuilhermeP96/mcp-server-excel) | [sbroenne/mcp-server-excel](https://github.com/sbroenne/mcp-server-excel) | `analytics-data`, `dependabot/npm_and_yarn/multi-c5ebbb4833`, `dependabot/npm_and_yarn/vscode-extension/fast-uri-3.1.7` | -- |
 | [mcp-windows](https://github.com/GuilhermeP96/mcp-windows) | [sbroenne/mcp-windows](https://github.com/sbroenne/mcp-windows) | `dependabot/npm_and_yarn/vscode-extension/oxlint-1.82.0`, `dependabot/npm_and_yarn/vscode-extension/types/node-26.5.1`, `dependabot/pip/tests/Sbroenne.WindowsMcp.LLM.Tests/anyio-4.15.1` | -- |
 | [ollama](https://github.com/GuilhermeP96/ollama) | [ollama/ollama](https://github.com/ollama/ollama) | `api`, `bmizerany/client-registry`, `bmizerany/embedspeedup` | PR Open |
@@ -255,8 +257,15 @@ Client identities, domains, hostnames, repositories, environment topology, crede
 <!-- START_SECTION:prs -->
 | PR | Repository | Status | Date |
 |----|-----------|--------|------|
-| [perf: index outgoing edges for transitive traversal](https://github.com/kedro-org/kedro-viz/pull/2808) | kedro-org/kedro-viz | ![Open](https://img.shields.io/badge/-Open-238636) | 2026-10-08 |
+| [feat: support Spark 3.2+ and Python 3.8+](https://github.com/GuilhermeP96/pyaccelerate/pull/2) | GuilhermeP96/pyaccelerate | ![Open](https://img.shields.io/badge/-Open-238636) | 2026-11-23 |
+| [Alinhar teste de download à amostra publicada 1.1.1](https://github.com/GuilhermeP96/datano-codex-academy/pull/2) | GuilhermeP96/datano-codex-academy | ![Merged](https://img.shields.io/badge/-Merged-8957e5) | 2026-10-28 |
+| [Preservar diagnóstico seguro de estatísticas no MCP](https://github.com/GuilhermeP96/animus/pull/9) | GuilhermeP96/animus | ![Closed](https://img.shields.io/badge/-Closed-da3633) | 2026-10-26 |
+| [Restore reliable Animus peer updates and governed federated memory](https://github.com/GuilhermeP96/animus/pull/7) | GuilhermeP96/animus | ![Merged](https://img.shields.io/badge/-Merged-8957e5) | 2026-10-20 |
+| [Sync current upstream and preserve optional winapp improvements](https://github.com/dnieri/mcp-windows/pull/1) | dnieri/mcp-windows | ![Open](https://img.shields.io/badge/-Open-238636) | 2026-10-18 |
+| [security: remove shared HMAC fallback from peer diagnostic](https://github.com/GuilhermeP96/animus/pull/6) | GuilhermeP96/animus | ![Merged](https://img.shields.io/badge/-Merged-8957e5) | 2026-10-13 |
+| [perf: index outgoing edges for transitive traversal](https://github.com/kedro-org/kedro-viz/pull/2808) | kedro-org/kedro-viz | ![Closed](https://img.shields.io/badge/-Closed-da3633) | 2026-10-08 |
 | [Add opt-in synchronous batching for metric histories](https://github.com/Galileo-Galilei/kedro-mlflow/pull/692) | Galileo-Galilei/kedro-mlflow | ![Open](https://img.shields.io/badge/-Open-238636) | 2026-10-08 |
+| [docs(CLAUDE.md): diagnose pre-v0.5.0 peers + manual-update/restart playbook](https://github.com/GuilhermeP96/animus/pull/1) | GuilhermeP96/animus | ![Merged](https://img.shields.io/badge/-Merged-8957e5) | 2026-06-09 |
 | [fix: prevent re.sub backreference corruption in README section updates](https://github.com/GuilhermeP96/GuilhermeP96/pull/1) | GuilhermeP96/GuilhermeP96 | ![Merged](https://img.shields.io/badge/-Merged-8957e5) | 2026-03-29 |
 | [feat: Ollama SDK integration, streaming UI, hardware-aware model selection](https://github.com/harshitgavita-07/Aios/pull/1) | harshitgavita-07/Aios | ![Merged](https://img.shields.io/badge/-Merged-8957e5) | 2026-03-27 |
 | [feat: autotune - automatic hardware-based performance optimization](https://github.com/ollama/ollama/pull/15081) | ollama/ollama | ![Open](https://img.shields.io/badge/-Open-238636) | 2026-03-26 |
@@ -288,9 +297,9 @@ Client identities, domains, hostnames, repositories, environment topology, crede
 <div align="center">
 
 <!-- START_SECTION:stats -->
-**26** public repos | **67** private repos | **10** followers | **9** PRs | **5** merged
+**27** public repos | **80** private repos | **12** followers | **16** public PRs | **9** merged
 <!-- END_SECTION:stats -->
 
-*Last updated: 2026-10-14 00:00 UTC*
+*Last updated: 2026-12-02 14:20 UTC*
 
 </div>

@@ -146,9 +146,9 @@ Areas include data engineering, web apps, network automation, enterprise integra
 | Metric | Value |
 |--------|-------|
 | PyPI Version | [0.12.0](https://pypi.org/project/pyaccelerate/0.12.0/) |
-| Latest GitHub Release | [v0.11.2](https://github.com/GuilhermeP96/pyaccelerate/releases/tag/v0.11.2) |
-| Modules | 27 |
-| Test Files | 21 |
+| Latest GitHub Release | [v0.12.0](https://github.com/GuilhermeP96/pyaccelerate/releases/tag/v0.12.0) |
+| Modules (release) | 28 |
+| Test Files (release) | 23 |
 | Stars | 0 |
 | GPU Vendors | NVIDIA, AMD, Intel, ARM |
 | Platforms | Linux, Windows, macOS, Android/Termux, IoT/SBC |
